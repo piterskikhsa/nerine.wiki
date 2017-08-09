@@ -1,1 +1,1 @@
-Welcome to the nerine wiki!
+Добро пожаловать!
