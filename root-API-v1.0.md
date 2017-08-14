@@ -11,6 +11,7 @@
 | PATCH | /api/v1.0/persons/12/ | обновить персону с id=12 |
 | DELETE | /api/v1.0/persons/12/ | удалить персону с id=12 |
 
+
 ## Ключевые слова  
 **/api/v1.0/persons/:person_id/keywords/**
 
@@ -22,8 +23,9 @@
 | PATCH | /api/v1.0/persons/7/keywords/4/ | - обновить ключевое слово с id=4 |
 | DELETE | /api/v1.0/persons/7/keywords/4/ | - удалить ключевое слово с id=4 |
 
+
 ## Сайты 
-/api/v1.0/sites/
+**/api/v1.0/sites/**
 
 | HTTP Метод | URL | Результат |
 | ------------- | ------------- | ------------- |
