@@ -6,8 +6,8 @@
 | ------------- | ------------- | ------------- |
 | GET  |  /api/user/personrank/ | получить колличество всех найденых совпадение |
 
-**Пример ответа:
-[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]
+Пример ответа:
+`[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]`
 
 ## Статистика по дням
 
