@@ -8,17 +8,38 @@
 
 Пример ответа:
 
-`[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]`
+`[
+    {
+        "name": "Putin",
+        "ranks_on_pages": 13
+    },
+    {
+        "name": "Navalniy",
+        "ranks_on_pages": 9
+    }
+]`
 
 ## Статистика по дням
 
 | HTTP Метод | URL | Результат |
 | ------------- | ------------- | ------------- |
-| GET  | /api/user/personrank/?date=YYYY-MM-DD |  получить колличество найденых совпадение на указанную дату  |
+| GET  | /api/user/daylyrank/YYYY-MM-DD |  получить колличество найденых совпадение на указанную дату  |
 
 Пример ответа:
 
-`[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]`
+`{
+    "url": "lenta/ru",
+    "ranks": [
+        {
+            "name": "Putin",
+            "rank": 5
+        },
+        {
+            "name": "Navalniy",
+            "rank": 4
+        }
+    ]
+}`
 
 
 
