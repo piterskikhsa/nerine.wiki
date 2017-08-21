@@ -7,6 +7,7 @@
 | GET  |  /api/user/personrank/ | получить колличество всех найденых совпадение |
 
 Пример ответа:
+
 `[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]`
 
 ## Статистика по дням
@@ -14,6 +15,10 @@
 | HTTP Метод | URL | Результат |
 | ------------- | ------------- | ------------- |
 | GET  | /api/user/personrank/?date=YYYY-MM-DD |  получить колличество найденых совпадение на указанную дату  |
+
+Пример ответа:
+
+`[{"name":"Putin","ranks_on_pages":[1,2]},{"name":"Navalniy","ranks_on_pages":[3,4]}]`
 
 
 
