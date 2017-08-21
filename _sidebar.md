@@ -14,6 +14,8 @@
 
 [User API v1.0](https://github.com/piterskikhsa/nerine/wiki/User-API-v1.0)
 
+[User API v1.0](https://github.com/piterskikhsa/nerine/wiki/User-API-v2.0)
+
 ### Прототипы
 [Прототип экранов](https://github.com/piterskikhsa/nerine/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF%D1%8B)
 
