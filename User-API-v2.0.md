@@ -4,6 +4,6 @@
 
 | HTTP Метод | URL | Результат |
 | ------------- | ------------- | ------------- |
-| POST  | "username=""&password="" host:/api/user/api-token-auth/ | получить получить аутентификационный токен |
+| POST  | host:/api/user/api-token-auth/  "username=""&password="" | получить получить аутентификационный токен |
 
 
