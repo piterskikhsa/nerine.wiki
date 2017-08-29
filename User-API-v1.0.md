@@ -16,7 +16,6 @@
         "rank": 10
     },
     {
-
         "lastDate": "2017-08-21",
         "person": "Putin",
         "rank": 12
